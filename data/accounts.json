@@ -1,0 +1,5 @@
+{
+    "ACC-001": {"titular": "Samuel Puerto", "saldo": 500000.0, "estado": "ACTIVA", "historial": []},
+    "ACC-002": {"titular": "Jonathan Bernal", "saldo": 12000.0, "estado": "ACTIVA", "historial": []},
+    "ACC-003": {"titular": "Harol Olivera", "saldo": 1000000.0, "estado": "BLOQUEADA", "historial": []}
+}

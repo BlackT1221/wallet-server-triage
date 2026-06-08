@@ -1,0 +1,14 @@
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+.env
+
+# Configuración de VS Code
+.vscode/
+
+# Archivos temporales
+*.log

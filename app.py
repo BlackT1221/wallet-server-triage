@@ -3,6 +3,7 @@ import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
 from controllers.account_controller import AccountController
+from middlewares.auth_middleware import validate_admin
 
 
 class SecureWalletAPI(BaseHTTPRequestHandler):
@@ -35,16 +36,42 @@ class SecureWalletAPI(BaseHTTPRequestHandler):
             payload = json.loads(
                 body.decode("utf-8")
             )
+
+            # Diagnóstico temporal
+            print("RUTA RECIBIDA:", self.path)
+
         except Exception:
             return self.response(
                 {"error": "Bad Request"},
                 400
             )
 
+        # Transferencias
         if self.path == "/api/v1/transactions/transfer":
 
             result, status = (
                 AccountController.transfer(
+                    payload
+                )
+            )
+
+            return self.response(
+                result,
+                status
+            )
+
+        # Endpoint administrativo protegido
+        if self.path == "/api/v1/accounts/admin/bypass-status":
+
+            if not validate_admin(self.headers):
+
+                return self.response(
+                    {"error": "Unauthorized"},
+                    401
+                )
+
+            result, status = (
+                AccountController.change_status(
                     payload
                 )
             )

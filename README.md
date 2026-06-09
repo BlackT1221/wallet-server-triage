@@ -4,7 +4,7 @@
 
 Hemos heredado el prototipo de un Microservidor de Transacciones Financieras de una Fintech aliada. El sistema está escrito en Python puro para optimizar recursos de infraestructura, pero el código actual viola múltiples principios de diseño seguro, escalabilidad y mantenibilidad. El cliente reporta pérdidas de dinero inexplicables en simulaciones de alta concurrencia y vulnerabilidades severas en auditorías de caja negra.
 
-Su misión es auditar el código, identificar los fallos de arquitectura y reescribir el sistema bajo estándares de calidad industrial utilizando un flujo de trabajo colaborativo profesional en GitHub.
+Su misión es auditar el código, identificar los fallos de arquitectura y reescribir el sistema bajo estándares de calidad industrial utilizando un flujo de trabajo colaborativo profesional en GitHub..
 
 ---
 

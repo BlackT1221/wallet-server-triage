@@ -11,3 +11,5 @@ def obtener_cuentas():
 def guardar_cuentas(datos):
     with open(DATA_FILE, "w") as f:
         json.dump(datos, f, indent=4)
+
+        
